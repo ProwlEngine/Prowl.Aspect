@@ -1,5 +1,7 @@
 # Prowl.Aspect
 
+> **Status: unmaintained and not currently working.** This library is no longer actively maintained, and its IL weaver has known bugs, so it is not in a fully working state. Provided as-is; use at your own risk.
+
 ![Github top languages](https://img.shields.io/github/languages/top/prowlengine/prowl.aspect)
 [![GitHub license](https://img.shields.io/github/license/prowlengine/prowl.aspect?style=flat-square)](https://github.com/prowlengine/prowl.aspect/blob/main/LICENSE)
 [![Discord](https://img.shields.io/discord/1151582593519722668?logo=discord)](https://discord.gg/BqnJ9Rn4sn)
@@ -33,7 +35,7 @@ Prowl.Aspect is an open-source, **[MIT-licensed](#span-aligncenter-license-span)
 
 ## 🎯 Current Status
 
-**Production Ready** - All 86 tests passing (100%)
+**Unmaintained** - the weaver has known bugs; tests only pass when the weaver is run manually over the test assembly, and one edge case still fails
 
 - ✅ **Method Interception** - OnEntry/OnSuccess/OnException/OnExit lifecycle hooks
 - ✅ **Property Interception** - OnGetValue/OnSetValue with value modification
@@ -307,7 +309,7 @@ Prowl.Aspect/
 
 # <span align="center">⚙️ Implementation Status ⚙️</span>
 
-### ✅ Completed & Working (100% - All 86 Tests Passing)
+### Implemented (but unmaintained; see the status note at the top)
 
 - Full API design with 86 comprehensive tests
 - Core aspect attribute classes (OnMethodBoundaryAspect, MethodInterceptionAspect, LocationInterceptionAspect)
